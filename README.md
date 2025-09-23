@@ -1,6 +1,6 @@
 # Saudi Cloud Solutions (SCS) Website
 
-This repository contains the code for the Saudi Cloud Solutions (SCS) website, a fully responsive website that works across all device sizes.
+This repository contains the code for the Emporos website, a fully responsive website that works across all device sizes.
 
 ## Features
 
